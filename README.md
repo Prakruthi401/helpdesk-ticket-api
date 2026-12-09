@@ -2,6 +2,8 @@
 
 A REST API for an IT helpdesk, built with C#, ASP.NET Core 8 and SQL Server (Entity Framework Core). People raise support tickets, support staff move them through a workflow and comment on them, and a stats endpoint shows how the queue is doing.
 
+![Demo](docs/demo.svg)
+
 I built it to practise the pieces a normal business API needs: clean REST endpoints, validation, a real relational schema, business rules, and tests.
 
 ## What it does
